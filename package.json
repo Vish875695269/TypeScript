@@ -1,0 +1,11 @@
+{
+  "name": "05ts",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "git repository"
+  },
+  "author": "Vishwambhar",
+  "license": "ISC",
+  "description": ""
+}
